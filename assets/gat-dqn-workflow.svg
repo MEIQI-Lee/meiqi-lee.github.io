@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="1040" height="590" viewBox="0 0 1040 590">
+ <title>GAT–DQN Transaction Fraud Detection</title>
+ <desc>The GAT assigns transaction risk scores. Its trained weights and node embeddings are reused by a DQN that selects edges to explain the prediction for a target transaction.</desc>
+ <g class="layer">
+  <title>Layer 1</title>
+  <rect fill="#ffffff" height="590" id="svg_1" width="1040"/>
+  <text fill="#142640" font-family="Arial" font-size="40" font-weight="700" id="svg_2" text-anchor="middle" x="520" y="53">GAT–DQN Transaction Fraud Detection</text>
+  <rect fill="#eaf4fc" height="211" id="svg_3" rx="22" width="996" x="22" y="77"/>
+  <rect fill="#cbe4f8" height="35" id="svg_4" rx="17" width="216" x="42" y="94"/>
+  <text fill="#173955" font-family="Arial" font-size="21" font-weight="700" id="svg_5" text-anchor="middle" x="150" y="118">GAT DETECTION</text>
+  <rect fill="#fff0e4" height="241" id="svg_6" rx="22" width="996" x="22" y="327"/>
+  <rect fill="#f9d9c2" height="35" id="svg_7" rx="17" width="235" x="42" y="344"/>
+  <text fill="#663927" font-family="Arial" font-size="21" font-weight="700" id="svg_8" text-anchor="middle" x="159" y="368">DQN EXPLANATION</text>
+  <g fill="none" id="svg_9" stroke="#243b56" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+   <path d="m229,175l80,0m-11,-9l11,9l-11,9m179,-9l80,0m-11,-9l11,9l-11,9m181,-9l80,0m-11,-9l11,9l-11,9" id="svg_10"/>
+   <path d="m229,429l80,0m-11,-9l11,9l-11,9m179,-9l80,0m-11,-9l11,9l-11,9m181,-9l80,0m-11,-9l11,9l-11,9" id="svg_11"/>
+  </g>
+  <path d="m644,273l0,33l-498,0l0,20" fill="none" id="svg_12" stroke="#536b83" stroke-dasharray="7 6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="m138,316l8,10l8,-10" fill="none" id="svg_13" stroke="#536b83" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <rect fill="#ffffff" height="29" id="svg_14" rx="10" width="222" x="384" y="292"/>
+  <text fill="#4a6077" font-family="Arial" font-size="18" font-weight="700" id="svg_15" text-anchor="middle" x="495" y="313">Trained GAT checkpoint</text>
+  <g id="svg_16" stroke="#233c59" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+   <path d="m119,145l55,11m-52,-3l15,41m33,-33l-29,32m4,4l39,-9" fill="none" id="svg_17"/>
+   <circle cx="117" cy="143" fill="#94c9ee" id="svg_18" r="10"/>
+   <circle cx="175" cy="155" fill="#ffffff" id="svg_19" r="9"/>
+   <circle cx="137" cy="198" fill="#b8ddf6" id="svg_20" r="11"/>
+   <circle cx="189" cy="186" fill="#ffffff" id="svg_21" r="9"/>
+   <rect fill="#ffffff" height="65" id="svg_22" rx="8" width="56" x="367" y="140"/>
+   <path d="m378,157l32,0m-32,15l22,0m-22,15l32,0" fill="none" id="svg_23"/>
+   <circle cx="408" cy="172" fill="#98c8eb" id="svg_24" r="4"/>
+   <circle cx="383" cy="187" fill="#98c8eb" id="svg_25" r="4"/>
+   <path d="m601,156l42,15l-42,17m42,-17l42,-15m-42,15l42,17" fill="none" id="svg_26"/>
+   <circle cx="601" cy="156" fill="#ffffff" id="svg_27" r="8"/>
+   <circle cx="601" cy="188" fill="#ffffff" id="svg_28" r="8"/>
+   <circle cx="643" cy="171" fill="#8fc6ef" id="svg_29" r="15"/>
+   <circle cx="685" cy="156" fill="#ffffff" id="svg_30" r="8"/>
+   <circle cx="685" cy="188" fill="#ffffff" id="svg_31" r="8"/>
+   <path d="m854,201l0,-61m0,61l73,0" fill="none" id="svg_32"/>
+   <rect fill="#cbe4f8" height="25" id="svg_33" rx="2" width="12" x="868" y="176"/>
+   <rect fill="#93c6ed" height="38" id="svg_34" rx="2" width="12" x="889" y="163"/>
+   <rect fill="#588fc2" height="52" id="svg_35" rx="2" width="12" x="910" y="149"/>
+  </g>
+  <g fill="#142640" font-family="Arial" font-size="23" font-weight="700" id="svg_36" text-anchor="middle">
+   <text id="svg_37" x="146" y="239">Elliptic Data</text>
+   <text id="svg_38" x="395" y="239">Graph Preparation</text>
+   <text id="svg_39" x="644" y="239">Train GAT</text>
+   <text id="svg_40" x="894" y="239">Fraud Risk Score</text>
+  </g>
+  <g fill="#425b72" font-family="Arial" font-size="17" id="svg_41" text-anchor="middle">
+   <text id="svg_42" x="146" y="265">Features, edges, labels</text>
+   <text id="svg_43" x="395" y="265">Directed graph + splits</text>
+   <text id="svg_44" x="644" y="265">Two attention layers</text>
+   <text id="svg_45" x="894" y="265">Illicit or licit</text>
+  </g>
+  <g id="svg_46" stroke="#684439" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+   <path d="m130,417l0,-10a16,16 0 0 1 32,0l0,10" fill="none" id="svg_47"/>
+   <rect fill="#f5c8a7" height="38" id="svg_48" rx="8" width="50" x="121" y="416"/>
+   <circle cx="146" cy="434" fill="#ffffff" id="svg_49" r="4"/>
+   <circle cx="394" cy="425" fill="#fff9f3" id="svg_50" r="36" stroke="#d8a784" stroke-dasharray="4 5"/>
+   <path d="m394,426l-26,-14m26,14l25,-17m-25,17l20,22" fill="none" id="svg_51"/>
+   <circle cx="368" cy="412" fill="#ffffff" id="svg_52" r="6"/>
+   <circle cx="419" cy="409" fill="#ffffff" id="svg_53" r="6"/>
+   <circle cx="414" cy="448" fill="#ffffff" id="svg_54" r="6"/>
+   <circle cx="394" cy="426" fill="#e79b67" id="svg_55" r="10"/>
+   <path d="m624,414a24,24 0 0 1 39,-7l6,7m0,-12l0,12l-12,0m6,22a24,24 0 0 1 -39,7l-6,-7m0,12l0,-12l12,0" fill="none" id="svg_56"/>
+   <circle cx="643" cy="425" fill="#efb789" id="svg_57" r="9"/>
+   <path d="m863,412l34,17l25,19m-25,-19l18,-25" fill="none" id="svg_58"/>
+   <path d="m863,412l34,17l25,19" fill="none" id="svg_59" stroke="#be642f" stroke-width="6"/>
+   <circle cx="863" cy="412" fill="#f9d6b6" id="svg_60" r="8"/>
+   <circle cx="897" cy="429" fill="#e89961" id="svg_61" r="10"/>
+   <circle cx="915" cy="404" fill="#ffffff" id="svg_62" r="6"/>
+   <circle cx="922" cy="448" fill="#f9d6b6" id="svg_63" r="8"/>
+  </g>
+  <g fill="#36271f" font-family="Arial" font-size="23" font-weight="700" id="svg_64" text-anchor="middle">
+   <text id="svg_65" x="146" y="486">Freeze GAT</text>
+   <text id="svg_66" x="395" y="486">2-Hop Neighborhood</text>
+   <text id="svg_67" x="644" y="486">DQN Edge Selection</text>
+   <text id="svg_68" x="894" y="486">Explanation Subgraph</text>
+  </g>
+  <g fill="#684439" font-family="Arial" font-size="17" id="svg_69" text-anchor="middle">
+   <text id="svg_70" x="146" y="512">Compute node embeddings</text>
+   <text id="svg_71" x="395" y="512">Collect candidate edges</text>
+   <text id="svg_72" x="644" y="512">Add one edge per step</text>
+   <text id="svg_73" x="894" y="512">Selected transaction edges</text>
+  </g>
+  <rect fill="#fbe0cc" height="27" id="svg_74" rx="13" width="468" x="286" y="531"/>
+  <text fill="#684439" font-family="Arial" font-size="17" font-weight="700" id="svg_75" text-anchor="middle" x="520" y="550">Reward: confidence gain + prediction fidelity</text>
+ </g>
+</svg>
