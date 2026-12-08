@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meiqi Li (李美奇)</title>
+<meta name="description" content="Meiqi Li, a software engineering master's student at Nankai University with a joint background in finance and computer science.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" hreflang="zh-CN" href="zh.html">
+<link rel="alternate" hreflang="en" href="index.html">
+</head>
+<body class="profile-site" id="top">
+<div class="aurora"><i></i><i></i><i></i></div>
+<canvas id="net"></canvas>
+
+<header class="site-head">
+  <div class="bar">
+    <a class="brand serif" href="#top">Meiqi Li</a>
+    <nav class="tabs" aria-label="Main navigation">
+      <a class="active" href="#about" aria-current="location">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>About</span>
+      </a>
+      <a href="#publications">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 3 5 3 2 4v14c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2v14"/></svg><span>Publications</span>
+      </a>
+      <a href="#projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM8 14h8"/></svg><span>Projects</span>
+      </a>
+      <a href="#internships">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a17 17 0 0 0 18 0M12 12v3"/></svg><span>Internships</span>
+      </a>
+      <a href="#competitions">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0zM7 5H3v2a4 4 0 0 0 4 4m10-6h4v2a4 4 0 0 1-4 4m-5 4v5m-4 1h8"/></svg><span>Competitions</span>
+      </a>
+      <a href="#education">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5m4-2v6"/></svg><span>Education</span>
+      </a>
+      <a href="#campus">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9h14v12M3 9l9-6 9 6M9 12v5m6-5v5"/></svg><span>Campus</span>
+      </a>
+    </nav>
+    <a class="language-switch" href="zh.html" lang="zh-CN" hreflang="zh-CN" aria-label="切换到中文">中文</a>
+  </div>
+</header>
+
+<main class="wrap profile-layout">
+  <aside class="profile-sidebar" aria-label="Profile">
+    <div class="portrait-frame">
+      <img src="assets/portrait-profile.png" width="864" height="1152" alt="Portrait of Meiqi Li">
+    </div>
+    <div class="profile-identity">
+      <p class="profile-name serif">Meiqi Li <small>(<span lang="zh-CN">李美奇</span>)</small></p>
+      <p class="profile-affiliation">Master's Student in Software Engineering<br>Nankai University</p>
+    </div>
+    <div class="head-social profile-social" aria-label="Contact and social links">
+        <a href="https://github.com/MEIQI-Lee" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.35.77 1.05.77 2.13v3.16c0 .3.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/meiqi-li-43382a320" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a href="https://xhslink.cn/o/7uOIUbUs6Jd" target="_blank" rel="noopener" title="RedNote" aria-label="RedNote">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="5" fill="#ff2442"/><text x="12" y="16.5" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="'PingFang SC',sans-serif">红</text></svg>
+        </a>
+        <a href="https://openreview.net/profile?id=%7EMeiqi_Li4" target="_blank" rel="noopener" title="OpenReview" aria-label="OpenReview">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 2v16h12V9h-5V4H6zm9 0v3h3l-3-3z"/><path d="m9.5 16.6-2.2-2.2 1.4-1.4 1.5 1.5 4-4 1.4 1.4-5.4 5.4z"/></svg>
+        </a>
+        <a href="https://orcid.org/0009-0000-4319-7390" target="_blank" rel="noopener" title="ORCID" aria-label="ORCID">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zM6 9h1.8v9H6zm.9-3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zm3.4 3H14a4.5 4.5 0 1 1 0 9h-3.7zm1.8 1.7v5.6H14a2.8 2.8 0 1 0 0-5.6z"/></svg>
+        </a>
+        <a href="mailto:meiqi.li@mail.nankai.edu.cn" title="Email" aria-label="Email">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm10 8.6L3.5 6.2v11.6h17V6.2L12 12.6zM4.6 6h14.8L12 10.9 4.6 6z"/></svg>
+        </a>
+      
+    </div>
+    <section class="profile-interests" aria-labelledby="interests-heading">
+      <h2 class="serif" id="interests-heading">Research Interests</h2>
+      <ul class="interest-tags" role="list">
+        <li>Financial Technology</li>
+        <li>Multi-Agent Systems</li>
+        <li>Quantitative Finance</li>
+        <li>LLM Benchmark Evaluation</li>
+      </ul>
+    </section>
+  </aside>
+
+  <div class="profile-content">
+    <section class="profile-section profile-about" id="about" aria-labelledby="about-heading">
+      <h1 class="serif" id="about-heading">About Me</h1>
+      <p class="lead">
+        I am a master's student in software engineering at <b><a href="https://www.nankai.edu.cn/" target="_blank" rel="noopener">Nankai University</a></b>. I studied finance, with a focus on intelligent finance and blockchain finance, at <b><a href="https://www.swufe.edu.cn/" target="_blank" rel="noopener">Southwestern University of Finance and Economics</a></b>, and computer science and technology at the <b><a href="https://www.uestc.edu.cn/" target="_blank" rel="noopener">University of Electronic Science and Technology of China</a></b>. The joint program awarded me bachelor's degrees in engineering and economics.
+      </p>
+      <p class="lead">
+        My internships included AI technology strategy at <b><a href="https://job.xiaohongshu.com/" target="_blank" rel="noopener">RedNote</a></b>, applied AI in the Artificial Intelligence Department at <b><a href="https://www.bobfintech.com.cn/" target="_blank" rel="noopener">BOB FinTech</a></b>, and quantitative research in the Financial Engineering Group at <b><a href="https://www.hfzq.com.cn/" target="_blank" rel="noopener">Huafu Securities</a></b>.
+      </p>
+      <p class="lead">
+        My current research focuses on <strong>Multi-Agent Systems</strong>, <strong>LLM Benchmark Evaluation</strong>, and <strong>Quantitative Investment</strong>, with a particular interest in <strong>AI4finance</strong>. Outside of research, music is part of my everyday life. I listen mostly to rock, Cantopop, and City Pop, and I'm an avid vinyl collector. I also enjoy travel, photography, and a good cup of coffee.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="assets/li-meiqi-resume.pdf" target="_blank" rel="noopener">View Resume</a>
+      </div>
+    </section>
+
+    <section class="profile-section" id="publications" aria-labelledby="publications-heading">
+      <header class="page-head">
+        <p class="idx">01 — PUBLICATIONS</p>
+        <h2 class="serif" id="publications-heading">Publications</h2>
+        <div class="hr"></div>
+      </header>
+      <article class="pub-item">
+        <div class="pub-topline">
+          <span class="pub-index">[N. #1]</span>
+          <span class="badge">CVPR 2027</span>
+          <span class="badge badge-review">UNDER REVIEW</span>
+          <span class="pub-role">MAIN CONFERENCE SUBMISSION</span>
+          <span class="pub-year">2026</span>
+        </div>
+
+        <div class="pub-main">
+          <a class="pub-thumb" href="assets/ins-fraud-framework.png" target="_blank" rel="noopener" title="View the full evaluation framework">
+            <img src="assets/ins-fraud-framework.png" width="954" height="549" loading="lazy" decoding="async" alt="INS-Fraud evaluation framework">
+          </a>
+
+          <div class="pub-info">
+            <h3 class="pub-title">INS-Fraud: Benchmarking Multimodal LLMs for Fraud Detection in Auto Insurance Claims</h3>
+
+            <p class="pub-authors">
+              Changyu Chen<sup>1</sup>, Linqi Zhang<sup>1</sup>, Hongxin Huan<sup>1</sup>,
+              <strong class="author-me">Meiqi Li</strong><sup>2</sup>, Cenwei Liu<sup>3</sup>,
+              Xiangxue Meng<sup>4</sup>, Chenwei Lin<sup>1</sup>, Xian Xu<sup>1</sup>
+            </p>
+            <p class="pub-affil">
+              <sup>1</sup> Fudan University &nbsp;·&nbsp;
+              <sup>2</sup> Nankai University &nbsp;·&nbsp;
+              <sup>3</sup> Tongji University &nbsp;·&nbsp;
+              <sup>4</sup> University of New South Wales
+            </p>
+          </div>
+        </div>
+
+        <div class="pub-links">
+          <a class="lnk" href="assets/ins-fraud-framework.png" target="_blank" rel="noopener">Framework ↗</a>
+          <button class="lnk lnk-abs" id="abs-toggle" type="button" aria-expanded="false" aria-controls="abs-panel">Abstract</button>
+          <button class="lnk" id="bib-toggle" type="button" aria-expanded="false" aria-controls="bib-panel">BibTeX Citation</button>
+          <span class="pub-note">Under review · Full text unavailable</span>
+        </div>
+        <div class="abs-panel" id="abs-panel" hidden>
+          <p class="abs-label">Abstract</p>
+          <p class="abs-en">Forged photographs in auto insurance claims can conflict with the damage documented in accident reports or with other photographs in the same submission. We introduce INS-Fraud to evaluate whether multimodal large language models (MLLMs) detect this fraud during automated claims review. We use four image forgery strategies for damage amplification and damage fabrication on a corpus of 8,463 genuine photographs of 3,356 vehicles. We further design five configurations to test for inconsistencies between photographs and written accident reports and for inconsistencies among photographs in the same claim, using single photograph forgery detection as a baseline. We find that MLLMs struggle to detect fraud when photographs give conflicting accounts of the same loss. Written accident reports give MLLMs a specific account of the damage to verify and help them explain why the submitted evidence is suspicious. For auto insurers, INS-Fraud helps assess whether automated reviews give claims handlers a concrete basis for investigating suspected vehicle damage fraud.</p>
+
+          <div class="pub-stats">
+            <div><span class="num">8,463</span><span class="lbl">Genuine photographs</span></div>
+            <div><span class="num">3,356</span><span class="lbl">Vehicles</span></div>
+            <div><span class="num"><i>4</i></span><span class="lbl">Forgery strategies</span></div>
+            <div><span class="num"><i>5</i></span><span class="lbl">Evaluation settings</span></div>
+          </div>
+          <div class="tags pub-tags">
+            <span class="tag">Multimodal LLM</span>
+            <span class="tag">Fraud Detection</span>
+            <span class="tag">Benchmark</span>
+            <span class="tag">Auto Insurance</span>
+            <span class="tag">Image Forgery</span>
+          </div>
+        </div>
+        <div class="bib-panel" id="bib-panel" hidden>
+          <p class="abs-label">BibTeX Citation</p>
+          <pre>@inproceedings{chen2027insfraud,
+      title     = {INS-Fraud: Benchmarking Multimodal LLMs for Fraud Detection in Auto Insurance Claims},
+      author    = {Changyu Chen and Linqi Zhang and Hongxin Huan and Meiqi Li and
+                   Cenwei Liu and Xiangxue Meng and Chenwei Lin and Xian Xu},
+      booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+      year      = {2027},
+      note      = {Under review}
+    }</pre>
+        </div>
+      </article>
+      <section class="framework">
+        <h3 class="fw-label">Framework · Configurations</h3>
+        <p class="fw-intro">
+          Starting with genuine photographs and accident reports, we apply four forgery strategies to <b>exaggerate</b> or <b>fabricate damage</b>. We construct five evaluation settings and ask multimodal LLMs to identify suspected fraud and explain their decisions. We report the <b>fraud detection rate</b> (FDR) and <b>rationale matching rate</b> (RMR).
+        </p>
+
+        <div class="cfg-grid">
+          <div class="cfg">
+            <span class="cfg-code">SVF</span>
+            <p class="cfg-name">Single-View Forgery</p>
+            <p class="cfg-desc">Detecting forgery in a single image, used as the baseline.</p>
+          </div>
+          <div class="cfg">
+            <span class="cfg-code">STC</span>
+            <p class="cfg-name">Single-View Text Inconsistency</p>
+            <p class="cfg-desc">Inconsistency between one photograph and the accident report.</p>
+          </div>
+          <div class="cfg">
+            <span class="cfg-code">CVI</span>
+            <p class="cfg-name">Cross-View Inconsistency</p>
+            <p class="cfg-desc">Inconsistency among photographs from the same claim.</p>
+          </div>
+          <div class="cfg">
+            <span class="cfg-code">MTC</span>
+            <p class="cfg-name">Multi-View Text Inconsistency</p>
+            <p class="cfg-desc">Inconsistency between multiple photographs and the accident report.</p>
+          </div>
+          <div class="cfg">
+            <span class="cfg-code">CCI</span>
+            <p class="cfg-name">Core-Companion Inconsistency</p>
+            <p class="cfg-desc">Inconsistency between a primary photograph and its companion photographs.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="profile-section" id="projects" aria-labelledby="projects-heading">
+      <header class="page-head">
+        <p class="idx">02 — PROJECTS</p>
+        <h2 class="serif" id="projects-heading">Projects</h2>
+        <div class="hr"></div>
+      </header>
+
+      <section class="project-list" aria-label="Selected projects">
+        <article class="pub-item project-card" aria-labelledby="finadvisor-title">
+          <div class="pub-topline">
+            <span class="badge">Multi-Agent Systems</span>
+            <span class="pub-year"><time datetime="2025-06">2025.06</time> — <time datetime="2025-09">2025.09</time></span>
+          </div>
+          <div class="pub-main">
+            <a class="pub-thumb" href="assets/finadvisor-workflow.png" target="_blank" rel="noopener" aria-label="View the full FinAdvisor workflow">
+              <img src="assets/finadvisor-workflow.png" width="1902" height="827" loading="lazy" decoding="async"
+                alt="Four stages of FinAdvisor: planning, execution, validation, and synthesis. Failed validation can trigger up to two replanning attempts.">
+            </a>
+            <div>
+              <h3 class="pub-title" id="finadvisor-title">FinAdvisor · Multi-Agent Investment Advisory Analysis</h3>
+              <p class="project-summary">For tasks such as stock screening, portfolio diagnostics, and asset allocation, a planning agent breaks natural-language questions into actionable steps. An execution agent runs structured data queries, financial models, and knowledge-base retrieval as needed.</p>
+              <p class="project-summary">A validation agent checks whether the results and evidence support an answer. A synthesis agent then assembles the findings and highlights relevant risks. Failed validation can trigger up to two replanning attempts. The dashboard shows the task list and each agent's status.</p>
+              <p class="pub-affil">Multi-agent task planning · Text-to-SQL · Portfolio return attribution · BM25 retrieval</p>
+            </div>
+          </div>
+          <div class="pub-links">
+            <a class="lnk" href="assets/finadvisor-workflow.png" target="_blank" rel="noopener">Workflow ↗</a>
+            <a class="lnk" href="https://github.com/MEIQI-Lee/financial-ai-advisor-agents" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="pub-item project-card" aria-labelledby="risk-title">
+          <div class="pub-topline">
+            <span class="badge">National Undergraduate Innovation Project · Lead</span>
+            <span class="pub-year">2024.06 — 2025.05</span>
+          </div>
+          <div class="pub-main">
+            <a class="pub-thumb" href="assets/gat-dqn-workflow.svg" target="_blank" rel="noopener" aria-label="View the full GAT–DQN fraud detection workflow">
+              <img src="assets/gat-dqn-workflow.svg" width="1040" height="590" loading="lazy" decoding="async"
+                alt="A two-layer GAT scores transactions in the directed Elliptic graph. With the GAT frozen, a DQN selects edges from a two-hop neighborhood to produce an explanatory subgraph.">
+            </a>
+            <div>
+              <h3 class="pub-title" id="risk-title">Transaction Fraud Detection with GAT and DQN</h3>
+              <p class="project-summary">The Elliptic Bitcoin transaction dataset is represented as a directed graph, with transactions as nodes and fund flows as edges. A two-layer graph attention network aggregates neighborhood information to score fraud risk. Performance is compared on out-of-time and stratified random splits.</p>
+              <p class="project-summary">With the trained GAT frozen, a deep Q-network selects edges from the target transaction's two-hop neighborhood. Its reward measures both the increase in fraud confidence and whether the predicted class is preserved. The selected edges form an explanatory subgraph.</p>
+              <p class="pub-affil">Graph attention networks · Transaction node classification · Out-of-time validation · Reinforcement learning for subgraph explanations</p>
+            </div>
+          </div>
+          <div class="pub-links">
+            <a class="lnk" href="assets/gat-dqn-workflow.svg" target="_blank" rel="noopener">Workflow ↗</a>
+            <a class="lnk" href="https://github.com/MEIQI-Lee/GAT-DQN-fraud-risk" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+      </section>
+    </section>
+
+    <section class="profile-section" id="internships" aria-labelledby="internships-heading">
+      <header class="page-head">
+        <p class="idx">03 — INTERNSHIP</p>
+        <h2 class="serif" id="internships-heading">Internships</h2>
+        <div class="hr"></div>
+      </header>
+
+      <ol class="experience-timeline" role="list">
+        <li class="experience-entry">
+          <span class="experience-year" aria-hidden="true">2026</span>
+          <article class="card">
+            <span class="sheen"></span>
+            <header class="experience-head">
+              <span class="experience-logo">
+                <img src="assets/logo-xiaohongshu.webp" width="191" height="192" loading="lazy" alt="">
+              </span>
+              <div>
+                <h3 class="serif">RedNote · Technology Strategy Group</h3>
+                <p class="internship-role">AI Technology Strategy Intern</p>
+              </div>
+              <p class="experience-date when">
+                <span><time datetime="2026-02">2026.02</time> — <time datetime="2026-04">2026.04</time></span>
+                <span>Shanghai</span>
+              </p>
+            </header>
+            <ul class="points">
+              <li>Built a full-stack sourcing agent that uses Claude to interpret requests and connects planning, data acquisition, and retrieval.</li>
+              <li>Integrated LinkedIn HarvestAPI and DataForSEO, implemented cross-process state persistence and resumption, and displayed execution traces and results in React and TypeScript.</li>
+              <li>Designed, built, and deployed OpenClaw skills for expert interview automation, candidate scoring, and Chinese transcripts of English-language podcasts.</li>
+            </ul>
+            <div class="stat"><span class="num"><i>3</i> stages</span><span class="lbl">Automated workflow</span></div>
+          </article>
+        </li>
+
+        <li class="experience-entry">
+          <span class="experience-year" aria-hidden="true">2025</span>
+          <article class="card">
+            <span class="sheen"></span>
+            <header class="experience-head">
+              <span class="experience-logo logo-bobfintech">
+                <img src="assets/logo-bobfintech.webp" width="256" height="256" loading="lazy" alt="">
+              </span>
+              <div>
+                <h3 class="serif">BOB FinTech · Artificial Intelligence Department</h3>
+                <p class="internship-role">AI Algorithm Intern</p>
+              </div>
+              <p class="experience-date when">
+                <span><time datetime="2025-06">2025.06</time> — <time datetime="2025-09">2025.09</time></span>
+                <span>Beijing</span>
+              </p>
+            </header>
+            <ul class="points">
+              <li>Helped design a four-stage architecture for planning, execution, validation, and synthesis. An LLM interprets intent and dispatches tasks to quantitative models.</li>
+              <li>Developed a planning agent that decomposes natural-language questions into database and model calls, and combines indicator extraction with Text-to-SQL.</li>
+              <li>Developed a portfolio analysis agent that reads screenshots with OCR and uses attribution and risk models to generate reports. Contributed to the design of the KYC workflow.</li>
+            </ul>
+            <div class="stat"><span class="num"><i>4</i> stages</span><span class="lbl">Multi-agent architecture</span></div>
+          </article>
+        </li>
+
+        <li class="experience-entry">
+          <article class="card">
+            <span class="sheen"></span>
+            <header class="experience-head">
+              <span class="experience-logo logo-huafu">
+                <img src="assets/logo-huafu.webp" width="640" height="427" loading="lazy" alt="">
+              </span>
+              <div>
+                <h3 class="serif">Huafu Securities · Financial Engineering Group</h3>
+                <p class="internship-role">Quantitative Research Intern</p>
+              </div>
+              <p class="experience-date when">
+                <span><time datetime="2025-01">2025.01</time> — <time datetime="2025-04">2025.04</time></span>
+                <span>Shanghai</span>
+              </p>
+            </header>
+            <ul class="points">
+              <li>Extracted high-frequency price and volume data with Python and SQL and added a momentum signal to the factor. Backtested excess return on the STAR Market rose from 29.51% to 36.47% over the full period.</li>
+              <li>Built an ALSTM with Qlib and PyTorch to forecast STAR Market stock returns using Alpha360 factors.</li>
+              <li>Developed a sampling strategy to replicate an index of equities underlying convertible bonds. Tracking error was below 2.3%, with 92% agreement with the benchmark's annualized return.</li>
+            </ul>
+            <div class="stat"><span class="num"><i>36.47%</i></span><span class="lbl">Factor excess return over the full period</span></div>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <section class="profile-section" id="competitions" aria-labelledby="competitions-heading">
+      <header class="page-head">
+        <p class="idx">04 — COMPETITION</p>
+        <h2 class="serif" id="competitions-heading">Competitions</h2>
+        <div class="hr"></div>
+      </header>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="year"><time datetime="2024-10">2024.10</time> — <time datetime="2024-11">2024.11</time></span>
+          <div>
+            <h3 class="serif">21st Sichuan Collegiate Data Science and Statistical Modeling Competition <span class="competition-award">· Provincial First Prize</span></h3>
+            <p class="role">Team lead · 4th of 279</p>
+            <p>Credit risk modeling across economic cycles with gradient boosting and automated hyperparameter optimization</p>
+            <ul class="points">
+              <li>Applied frequency and target encoding to high-cardinality categorical features.</li>
+              <li>Used CatBoost for adversarial validation to select training samples with distributions closer to the test set.</li>
+              <li>Combined XGBoost, LightGBM, and CatBoost by soft voting and tuned hyperparameters with Optuna.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="tl-item">
+          <time class="year" datetime="2023">2023</time>
+          <div>
+            <h3 class="serif">15th Chinese Mathematics Competition for College Students <span class="competition-award">· Provincial Second Prize</span></h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="profile-section" id="education" aria-labelledby="education-heading">
+      <header class="page-head">
+        <p class="idx">05 — EDUCATION</p>
+        <h2 class="serif" id="education-heading">Education</h2>
+        <div class="hr"></div>
+      </header>
+
+      <div class="timeline">
+        <article class="tl-item education-row">
+          <div class="school-mark"><img src="assets/school-nankai.webp" width="240" height="238" loading="lazy" alt=""></div>
+          <div class="school-info">
+            <h3 class="serif">Nankai University</h3>
+            <p>MEng in Software Engineering</p>
+          </div>
+          <p class="year"><time datetime="2026">2026</time> — <time datetime="2029">2029</time> (expected)</p>
+        </article>
+        <article class="tl-item education-row">
+          <div class="school-mark"><img src="assets/school-uestc.webp" width="240" height="239" loading="lazy" alt=""></div>
+          <div class="school-info">
+            <h3 class="serif">University of Electronic Science and Technology of China</h3>
+            <p>BEng in Computer Science and Technology (joint degree program)</p>
+          </div>
+          <p class="year"><time datetime="2022">2022</time> — <time datetime="2026">2026</time></p>
+        </article>
+        <article class="tl-item education-row">
+          <div class="school-mark school-mark-swufe"><img src="assets/school-swufe.webp" width="240" height="214" loading="lazy" alt=""></div>
+          <div class="school-info">
+            <h3 class="serif">Southwestern University of Finance and Economics</h3>
+            <p>Bachelor of Economics in Finance (Intelligent Finance and Blockchain Finance)</p>
+          </div>
+          <p class="year"><time datetime="2022">2022</time> — <time datetime="2026">2026</time></p>
+        </article>
+        <article class="tl-item education-row">
+          <div class="school-mark"><img src="assets/school-yuming.webp" width="187" height="86" loading="lazy" alt=""></div>
+          <div class="school-info">
+            <h3 class="serif">Dalian Yuming Senior High School</h3>
+            <p>High School Diploma, Science Track</p>
+          </div>
+          <p class="year"><time datetime="2019">2019</time> — <time datetime="2022">2022</time></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="profile-section" id="campus" aria-labelledby="campus-heading">
+      <header class="page-head">
+        <p class="idx">06 — CAMPUS</p>
+        <h2 class="serif" id="campus-heading">Campus Activities</h2>
+        <div class="hr"></div>
+      </header>
+
+      <section class="timeline">
+        <div class="tl-item">
+          <span class="year">2023.10 — 2024.06</span>
+          <div>
+            <h3 class="serif">UESTC · Mathematical Modeling Association</h3>
+            <p class="role">Head of Academic and Research Affairs</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <span class="year">2022.10 — 2023.06</span>
+          <div>
+            <h3 class="serif">SWUFE · Financial Modeling Association</h3>
+            <p class="role">Head of External Relations</p>
+          </div>
+        </div>
+      </section>
+
+    </section>
+  </div>
+</main>
+
+<footer class="site-foot wrap">
+  <span>©LI MEIQI</span>
+  <span class="f-social">
+    <a href="https://github.com/MEIQI-Lee" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.35.77 1.05.77 2.13v3.16c0 .3.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+    <a href="https://www.linkedin.com/in/meiqi-li-43382a320" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+    <a href="https://xhslink.cn/o/7uOIUbUs6Jd" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="5" fill="#ff2442"/><text x="12" y="16.5" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="'PingFang SC',sans-serif">红</text></svg>RedNote</a>
+    <a href="https://openreview.net/profile?id=%7EMeiqi_Li4" target="_blank" rel="noopener">OpenReview</a>
+    <a href="https://orcid.org/0009-0000-4319-7390" target="_blank" rel="noopener">ORCID</a>
+    <a href="mailto:meiqi.li@mail.nankai.edu.cn">
+      <svg viewBox="0 0 24 24"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm10 8.6L3.5 6.2v11.6h17V6.2L12 12.6zM4.6 6h14.8L12 10.9 4.6 6z"/></svg>Email</a>
+  </span>
+</footer>
+
+<script src="assets/particles.js" defer></script>
+<script src="assets/home.js" defer></script>
+</body>
+</html>
