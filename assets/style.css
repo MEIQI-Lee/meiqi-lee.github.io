@@ -150,22 +150,33 @@ body {
 .internship-role { margin-top:3px; color:var(--text-soft); font-size:13px; font-weight:600; line-height:1.5; }
 .competition-award { color:var(--emerald); font-size:.8em; white-space:nowrap; }
 
-.card {
+.card, .pub-item {
   position:relative; overflow:hidden; border-radius:6px;
-  background:linear-gradient(165deg,#fff 0%,var(--surface-2) 55%,var(--surface-3) 100%);
   box-shadow:var(--shadow-card);
-  padding:18px clamp(16px,2vw,24px);
   transition:transform .35s var(--ease), box-shadow .35s;
+}
+.card {
+  background:linear-gradient(165deg,#fff 0%,var(--surface-2) 55%,var(--surface-3) 100%);
+  padding:18px clamp(16px,2vw,24px);
   display:flex; flex-direction:column;
 }
-.card:hover { transform:translateY(-4px); box-shadow:var(--shadow-card-hover); }
-.card .sheen {
+.pub-item::before { content:''; }
+.card .sheen, .pub-item::before {
   position:absolute; top:0; bottom:0; width:70%; left:-80%;
   background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.55) 50%,transparent 80%);
   opacity:0; transform:skewX(-10deg); pointer-events:none;
   transition:left 1.4s cubic-bezier(.25,.8,.25,1), opacity .5s ease;
 }
-.card:hover .sheen { left:120%; opacity:.22; }
+@media (hover:hover) {
+  :is(.card,.pub-item):hover { transform:translateY(-4px); box-shadow:var(--shadow-card-hover); }
+  .card:hover .sheen, .pub-item:hover::before { left:120%; opacity:.22; }
+}
+:is(.card,.pub-item):active { transform:translateY(1px); box-shadow:var(--shadow-card); }
+@media (prefers-reduced-motion:reduce) {
+  .card, .pub-item { transition:none; }
+  :is(.card,.pub-item):is(:hover,:active) { transform:none; }
+  .card .sheen, .pub-item::before { display:none; }
+}
 
 .card .when { margin-left:auto; font-size:11px; color:var(--text-mute); font-family:'JetBrains Mono','Courier New',monospace; white-space:nowrap; }
 .card h3, .pub-title { font-size:20px; font-weight:700; line-height:1.4; }
@@ -253,8 +264,7 @@ ul.points li::before { content:''; position:absolute; left:0; top:.72em; width:4
 /* ---------- 论文页 ---------- */
 .pub-item {
   margin:40px 0 0; padding:20px 24px;
-  border-radius:6px; background:linear-gradient(165deg,#fff 0%,var(--surface-2) 60%,var(--surface-3) 100%);
-  box-shadow:var(--shadow-card);
+  background:linear-gradient(165deg,#fff 0%,var(--surface-2) 60%,var(--surface-3) 100%);
 }
 .pub-topline { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
 .pub-index { font-family:'JetBrains Mono','Courier New',monospace; font-size:11px; font-weight:700; color:var(--navy); letter-spacing:.06em; }
