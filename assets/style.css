@@ -237,10 +237,10 @@ ul.points li::before { content:''; position:absolute; left:0; top:.72em; width:4
 .tl-item .role { margin-top:6px; font-size:12px; color:var(--gold); letter-spacing:.08em; }
 .tl-item p { margin-top:10px; font-size:13px; color:var(--text-dim); line-height:1.9; }
 .tl-item .points { margin-top:6px; }
-.education-row {
-  grid-template-columns:48px minmax(0,1fr) max-content;
-  align-items:center; gap:16px; padding-block:16px;
-}
+.education-row, :where(#campus) .tl-item { gap:16px; padding-block:16px; }
+.education-row { grid-template-columns:48px minmax(0,1fr) max-content; align-items:center; }
+:where(#campus) .tl-item { grid-template-columns:max-content minmax(0,1fr); }
+:where(#campus) .tl-item .role { margin-top:3px; }
 .school-mark {
   position:relative; width:48px; height:48px; overflow:hidden;
   border:1px solid rgba(30,58,95,.1); border-radius:6px; background:#fff;
